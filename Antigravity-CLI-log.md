@@ -1,4 +1,4 @@
-> It seems colors only are available for VT100 terminals. I'm using a tmux-256color terminal when I'm
+<pre> It seems colors only are available for VT100 terminals. I'm using a tmux-256color terminal when I'm
   running tmux and outside of tmux, the terminal is xterm-256color.
 
   I'm trying to think of where I've seen the use of 256 colors or at least 16 colors in C/C++
@@ -706,3 +706,4 @@
   256color, xterm-256color, xterm-16color, xterm, vt100, dumb, COLORTERM=truecolor, and -c/-C flags;
   all passed.
 
+</pre>
